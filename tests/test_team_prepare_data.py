@@ -147,7 +147,10 @@ def test_x1_history_covering_all_valid_videos_leaves_no_fresh_capacity(pt_root, 
 def test_x1_e6b_video_absent_from_e6a_is_rejected(pt_root, tmp_path):
     e6a_only = _hist(tmp_path, 'e6a.json', [dict(video='video_t0')])
     consolidated = _hist(tmp_path, 'all.json', [dict(video='video_t0'), dict(video='video_v2')])
-    _, A1 = _alloc('d1', pt_root, e6a_only, tmp_path, 'a1.json', dev=8)
+    cap = ptd.allocate('d1', str(pt_root), e6a_only, dict(dev=1, confirm=0, train=0), report_only=True)['capacity']
+    # the whole fresh pool, so the check does not depend on the hash order of the encoded fixture videos (which differ
+    # across PyAV builds, e.g. macOS)
+    _, A1 = _alloc('d1', pt_root, e6a_only, tmp_path, 'a1.json', dev=cap['fresh_questions'])
     _, A2 = _alloc('d1', pt_root, consolidated, tmp_path, 'a2.json', dev=6)
     assert 'video_v2' in {n for g in A1['splits']['dev'] for n in g['names']}       # incomplete history lets it in
     assert 'video_v2' not in {n for g in A2['splits']['dev'] for n in g['names']}   # the consolidated one does not
