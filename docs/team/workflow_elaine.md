@@ -92,7 +92,7 @@ python -m pytest tests/test_team_chart_table.py -q     # parser, numbers/units/n
 python -m pytest tests -q
 ```
 
-**Step B: table fidelity on 100 dev charts** (one approval per backend). Both commands use the same released
+**Step B: table fidelity on 100 dev charts** (one approval per backend). **On Colab, DePlot needs its font cached first:** run notebook cell 5 with `ROLES = 'student,helper,chart_table'` in every new runtime. DePlot draws the prompt onto the chart with a font it fetches from the Hub on first use, and jobs run offline, so without it every chart fails with `LocalEntryNotFoundError` (2026-12-09). Both commands use the same released
 version, `team-v1.1`, as the step C comparison, so the table is read with the same settings in both steps (review v1.1
 U1, U5):
 
