@@ -97,15 +97,15 @@ read -r -p "Verified D2 bundle path: " TEAM_BUNDLE
 python -m tools.team_run validate-data --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE"
 python -m tools.team_models check --protocol configs/team/protocol_v1.json            # offline; never downloads
 git switch --detach <executable_commit>     # production runs use the exact executable checkout
-python -m tools.team_run smoke --release team-v1.1 --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE" --n 3 --approval approvals/<smoke-id>.json
-python -m tools.team_run pilot --release team-v1.1 --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE" --split dev --limit 20 --approval approvals/<pilot-id>.json
+python -m tools.team_run smoke --release team-v1.1 --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE" --backend grounding_dino --n 3 --approval approvals/<smoke-id>.json
+python -m tools.team_run pilot --release team-v1.1 --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE" --backend grounding_dino --split dev --limit 20 --approval approvals/<pilot-id>.json
 ```
 
 **Full frozen run.** Use one invocation. It prints one JSON line with `RUN_PATH` and returns the real exit code; the
 log goes to your ignored workspace:
 
 ```bash
-OUT=$(python -m tools.team_run run --release team-v1.1 --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE" --split dev --phase frozen --approval approvals/<run-id>.json) || { echo "run failed"; exit 1; }
+OUT=$(python -m tools.team_run run --release team-v1.1 --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE" --backend grounding_dino --split dev --phase frozen --approval approvals/<run-id>.json) || { echo "run failed"; exit 1; }
 TEAM_RUN=$(python -c "import json,sys; print(json.loads(sys.argv[1].splitlines()[-1])['RUN_PATH'])" "$OUT")
 echo "$TEAM_RUN"
 ```
@@ -120,7 +120,7 @@ echo "$TEAM_RUN"
 Each step has its **own** approval record:
 
 ```bash
-python -m tools.team_run collect  --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE" --split train --approval approvals/<collect-id>.json   # a NEW train-split attempt (v0.6 C3)
+python -m tools.team_run collect  --config configs/team/d2_vsr.json --bundle "$TEAM_BUNDLE" --backend grounding_dino --split train --approval approvals/<collect-id>.json   # a NEW train-split attempt (v0.6 C3)
 python -m tools.team_run train    --run <collect RUN_PATH> --arm action_note --approval approvals/<train-an-id>.json
 python -m tools.team_run train    --run <collect RUN_PATH> --arm control     --approval approvals/<train-ctl-id>.json
 python -m tools.team_run evaluate --run <train RUN_PATH> --split dev --approval approvals/<eval-id>.json
