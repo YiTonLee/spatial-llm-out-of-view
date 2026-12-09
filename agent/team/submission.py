@@ -203,6 +203,18 @@ def _text_digest(b):
     return sha256_bytes(b)
 
 
+def release_readiness(desc, domain):
+    """The descriptor's readiness for one domain. A domain the descriptor does not list has no production tool
+    backend, which the runner records as {} (tools/team_run.py release identity): absent and empty are the same."""
+    return (desc.get('readiness') or {}).get(domain) or {}
+
+
+def readiness_matches(recorded, desc, domain):
+    """True when a run's recorded readiness equals the release's for its domain (2026-12-09 fix: D1, absent from the
+    team-v1.1 readiness, was compared as None against the recorded {})."""
+    return (recorded or {}) == release_readiness(desc, domain)
+
+
 def eligibility(M, bundle_meta, rows, release=None):
     """The ONE decision whether a run may support a scientific claim (reviews v0.8 N6, v0.9 S1).
     -> dict(eligible, reasons). `release` is a ReleaseContext for M['release'], or None when it is unavailable.
@@ -253,8 +265,8 @@ def eligibility(M, bundle_meta, rows, release=None):
         return dict(eligible=False, reasons=R)
     if spec_digest(dict(config_path=M['config_path'], config=cfg, protocol=proto)) != M.get('resolved_sha256'):
         R.append('resolved config/protocol digest differs from the release')
-    want_ready = (D.get('readiness') or {}).get(M.get('domain'))
-    if M.get('readiness') != want_ready:
+    want_ready = release_readiness(D, M.get('domain'))
+    if not readiness_matches(M.get('readiness'), D, M.get('domain')):
         R.append('readiness differs from the release descriptor')
     bad = [a for a in M.get('arms', []) if cfg['arms'].get(a, 'not_applicable') == 'not_applicable']
     if bad:
