@@ -1,0 +1,377 @@
+{
+ "kind": "authoritative",
+ "problems": [],
+ "runs": {
+  "elaine-d3-frozen-44edd943b897-20261209T203353Z-d437b1": {
+   "domain": "d3",
+   "member": "elaine",
+   "code_status": "production",
+   "accuracy": {
+    "3b_direct": 72.66666666666667,
+    "7b_direct": 80.0,
+    "note_skip": 73.66666666666667,
+    "note_shuffled": 69.0,
+    "note_forced_tool": 77.66666666666667,
+    "note_selective": 77.33333333333333
+   },
+   "paired": {
+    "3b_direct - note_skip": {
+     "diff": -1.0,
+     "ci": [
+      -5.67,
+      3.67
+     ],
+     "fixes": 24,
+     "breaks": 27,
+     "n": 300,
+     "groups": 150
+    },
+    "7b_direct - note_skip": {
+     "diff": 6.33,
+     "ci": [
+      2.67,
+      10.33
+     ],
+     "fixes": 28,
+     "breaks": 9,
+     "n": 300,
+     "groups": 150
+    },
+    "note_shuffled - note_skip": {
+     "diff": -4.67,
+     "ci": [
+      -9.33,
+      0.0
+     ],
+     "fixes": 20,
+     "breaks": 34,
+     "n": 300,
+     "groups": 150
+    },
+    "note_forced_tool - note_skip": {
+     "diff": 4.0,
+     "ci": [
+      0.0,
+      8.0
+     ],
+     "fixes": 26,
+     "breaks": 14,
+     "n": 300,
+     "groups": 150
+    },
+    "note_selective - note_skip": {
+     "diff": 3.67,
+     "ci": [
+      -0.33,
+      7.67
+     ],
+     "fixes": 25,
+     "breaks": 14,
+     "n": 300,
+     "groups": 150
+    }
+   },
+   "n_items": 300,
+   "groups": 150,
+   "centrally_rescored": true,
+   "eligible_for_claims": true,
+   "eligibility_reasons": []
+  },
+  "elaine-d3-frozen-a36d76b190de-20261209T153619Z-858902": {
+   "domain": "d3",
+   "member": "elaine",
+   "code_status": "production",
+   "accuracy": {
+    "3b_direct": 72.33333333333333,
+    "7b_direct": 79.33333333333333,
+    "note_skip": 74.66666666666667,
+    "note_shuffled": 69.33333333333333,
+    "note_forced_tool": 77.33333333333333,
+    "note_selective": 77.33333333333333
+   },
+   "paired": {
+    "3b_direct - note_skip": {
+     "diff": -2.33,
+     "ci": [
+      -7.0,
+      2.33
+     ],
+     "fixes": 22,
+     "breaks": 29,
+     "n": 300,
+     "groups": 150
+    },
+    "7b_direct - note_skip": {
+     "diff": 4.67,
+     "ci": [
+      1.0,
+      8.67
+     ],
+     "fixes": 26,
+     "breaks": 12,
+     "n": 300,
+     "groups": 150
+    },
+    "note_shuffled - note_skip": {
+     "diff": -5.33,
+     "ci": [
+      -10.0,
+      -0.67
+     ],
+     "fixes": 19,
+     "breaks": 35,
+     "n": 300,
+     "groups": 150
+    },
+    "note_forced_tool - note_skip": {
+     "diff": 2.67,
+     "ci": [
+      -0.67,
+      6.33
+     ],
+     "fixes": 18,
+     "breaks": 10,
+     "n": 300,
+     "groups": 150
+    },
+    "note_selective - note_skip": {
+     "diff": 2.67,
+     "ci": [
+      -0.67,
+      6.0
+     ],
+     "fixes": 17,
+     "breaks": 9,
+     "n": 300,
+     "groups": 150
+    }
+   },
+   "n_items": 300,
+   "groups": 150,
+   "centrally_rescored": true,
+   "eligible_for_claims": true,
+   "eligibility_reasons": []
+  },
+  "nate-d2-frozen-56fbde7f41ad-20261209T073959Z-0160ad": {
+   "domain": "d2",
+   "member": "nate",
+   "code_status": "production",
+   "accuracy": {
+    "3b_direct": 84.33333333333333,
+    "7b_direct": 86.66666666666667,
+    "note_skip": 78.66666666666667,
+    "note_shuffled": 78.0,
+    "note_forced_tool": 77.33333333333333,
+    "note_selective": 79.0
+   },
+   "paired": {
+    "3b_direct - note_skip": {
+     "diff": 5.67,
+     "ci": [
+      1.03,
+      10.42
+     ],
+     "fixes": 35,
+     "breaks": 18,
+     "n": 300,
+     "groups": 265
+    },
+    "7b_direct - note_skip": {
+     "diff": 8.0,
+     "ci": [
+      4.07,
+      12.05
+     ],
+     "fixes": 32,
+     "breaks": 8,
+     "n": 300,
+     "groups": 265
+    },
+    "note_shuffled - note_skip": {
+     "diff": -0.67,
+     "ci": [
+      -5.12,
+      3.95
+     ],
+     "fixes": 23,
+     "breaks": 25,
+     "n": 300,
+     "groups": 265
+    },
+    "note_forced_tool - note_skip": {
+     "diff": -1.33,
+     "ci": [
+      -4.67,
+      2.03
+     ],
+     "fixes": 12,
+     "breaks": 16,
+     "n": 300,
+     "groups": 265
+    },
+    "note_selective - note_skip": {
+     "diff": 0.33,
+     "ci": [
+      -1.66,
+      2.33
+     ],
+     "fixes": 5,
+     "breaks": 4,
+     "n": 300,
+     "groups": 265
+    }
+   },
+   "n_items": 300,
+   "groups": 265,
+   "centrally_rescored": true,
+   "eligible_for_claims": true,
+   "eligibility_reasons": []
+  },
+  "yitong-d1-frozen-dc66195636a2-20261209T193624Z-73edc3": {
+   "domain": "d1",
+   "member": "yitong",
+   "code_status": "production",
+   "accuracy": {
+    "3b_direct": 46.103896103896105,
+    "7b_direct": 46.103896103896105,
+    "note_skip": 48.701298701298704,
+    "note_shuffled": 40.25974025974026,
+    "d1_7b_facts_then_7b_answer": 46.753246753246756
+   },
+   "paired": {
+    "3b_direct - note_skip": {
+     "diff": -2.6,
+     "ci": [
+      -12.25,
+      7.01
+     ],
+     "fixes": 23,
+     "breaks": 27,
+     "n": 154,
+     "groups": 124
+    },
+    "7b_direct - note_skip": {
+     "diff": -2.6,
+     "ci": [
+      -11.61,
+      6.45
+     ],
+     "fixes": 21,
+     "breaks": 25,
+     "n": 154,
+     "groups": 124
+    },
+    "note_shuffled - note_skip": {
+     "diff": -8.44,
+     "ci": [
+      -17.88,
+      1.3
+     ],
+     "fixes": 21,
+     "breaks": 34,
+     "n": 154,
+     "groups": 124
+    },
+    "d1_7b_facts_then_7b_answer - note_skip": {
+     "diff": -1.95,
+     "ci": [
+      -11.11,
+      7.01
+     ],
+     "fixes": 23,
+     "breaks": 26,
+     "n": 154,
+     "groups": 124
+    }
+   },
+   "n_items": 154,
+   "groups": 124,
+   "centrally_rescored": true,
+   "eligible_for_claims": true,
+   "eligibility_reasons": []
+  },
+  "yitong-d4-frozen-8b8876db525b-20261209T191600Z-1663e8": {
+   "domain": "d4",
+   "member": "yitong",
+   "code_status": "production",
+   "accuracy": {
+    "3b_direct": 37.666666666666664,
+    "7b_direct": 37.333333333333336,
+    "note_skip": 30.666666666666668,
+    "note_shuffled": 37.333333333333336,
+    "note_forced_tool": 31.666666666666668,
+    "note_selective": 31.0
+   },
+   "paired": {
+    "3b_direct - note_skip": {
+     "diff": 7.0,
+     "ci": [
+      2.0,
+      12.0
+     ],
+     "fixes": 39,
+     "breaks": 18,
+     "n": 300,
+     "groups": 300
+    },
+    "7b_direct - note_skip": {
+     "diff": 6.67,
+     "ci": [
+      1.67,
+      12.0
+     ],
+     "fixes": 41,
+     "breaks": 21,
+     "n": 300,
+     "groups": 300
+    },
+    "note_shuffled - note_skip": {
+     "diff": 6.67,
+     "ci": [
+      2.0,
+      11.33
+     ],
+     "fixes": 36,
+     "breaks": 16,
+     "n": 300,
+     "groups": 300
+    },
+    "note_forced_tool - note_skip": {
+     "diff": 1.0,
+     "ci": [
+      -3.0,
+      4.67
+     ],
+     "fixes": 19,
+     "breaks": 16,
+     "n": 300,
+     "groups": 300
+    },
+    "note_selective - note_skip": {
+     "diff": 0.33,
+     "ci": [
+      -2.0,
+      2.67
+     ],
+     "fixes": 7,
+     "breaks": 6,
+     "n": 300,
+     "groups": 300
+    }
+   },
+   "n_items": 300,
+   "groups": 300,
+   "centrally_rescored": true,
+   "eligible_for_claims": true,
+   "eligibility_reasons": []
+  }
+ },
+ "excluded": [],
+ "included": [
+  "elaine-d3-frozen-44edd943b897-20261209T203353Z-d437b1",
+  "elaine-d3-frozen-a36d76b190de-20261209T153619Z-858902",
+  "nate-d2-frozen-56fbde7f41ad-20261209T073959Z-0160ad",
+  "yitong-d1-frozen-dc66195636a2-20261209T193624Z-73edc3",
+  "yitong-d4-frozen-8b8876db525b-20261209T191600Z-1663e8"
+ ]
+}
