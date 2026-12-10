@@ -1,0 +1,16 @@
+{
+ "ledger": {
+  "approvals": [
+   "elaine-d3-cmp-1"
+  ],
+  "expires_at": "2026-12-09T23:59:00-05:00",
+  "gpu_seconds": 7502.694173394945,
+  "max_gpu_minutes": 180,
+  "max_items": 300
+ },
+ "status": {
+  "at": "2026-12-09T17:44:57.869432+00:00",
+  "reason": "",
+  "state": "complete"
+ }
+}
