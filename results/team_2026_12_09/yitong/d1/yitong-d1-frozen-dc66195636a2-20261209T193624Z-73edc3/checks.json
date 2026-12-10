@@ -1,0 +1,16 @@
+{
+ "ledger": {
+  "approvals": [
+   "v11-frozen-d1"
+  ],
+  "expires_at": "2026-12-10T00:00:00-05:00",
+  "gpu_seconds": 529.0330346999954,
+  "max_gpu_minutes": 120,
+  "max_items": 154
+ },
+ "status": {
+  "at": "2026-12-09T19:45:41.248550+00:00",
+  "reason": "",
+  "state": "complete"
+ }
+}
